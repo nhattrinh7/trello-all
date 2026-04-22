@@ -2,13 +2,14 @@
   <strong>Lưu ý</strong><br />
   Render lâu không có request tới sẽ tạm đóng, truy cập lại hơi lâu mong anh/chị thông cảm
   <br /><br />
-  <strong>Do deploy lên Vercel bị lỗi link verify-email</strong>, anh/chị sử dụng các tài khoản sau để đăng nhập:
+  
   <br /><br />
   <strong>Tài khoản test</strong><br />
   1) email: <code>user1@gmail.com</code><br />
   pass: <code>trelloclone123</code><br /><br />
   2) email: <code>user2@gmail.com</code><br />
   pass: <code>trelloclone123</code>
+  <br /><br />
 </div>
 
 Source code FE: https://github.com/nhattrinh7/trello-web-tqd  
