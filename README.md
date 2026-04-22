@@ -2,8 +2,7 @@
   <strong>Lưu ý</strong><br />
   Render lâu không có request tới sẽ tạm đóng, truy cập lại hơi lâu mong anh/chị thông cảm
   <br /><br />
-  
-  <br /><br />
+
   <strong>Tài khoản test</strong><br />
   1) email: <code>user1@gmail.com</code><br />
   pass: <code>trelloclone123</code><br /><br />
